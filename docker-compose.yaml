@@ -69,6 +69,7 @@ services:
   # container, which forwards to concierge:8080.
   tunnel:
     container_name: concierge-tunnel
+    restart: unless-stopped
     image: cloudflare/cloudflared:2026.10.7
     networks:
       - llm-network
